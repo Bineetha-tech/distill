@@ -290,13 +290,14 @@ cd distill/backend
 cd distill/frontend
 npm run dev
 ```
+##testing my git push
 
 ### Step 9 — Open the app
 
 Visit **http://localhost:5173**
 
 ---
-
+## I have added some lines 
 ## Setup — Ollama (Alternative)
 
 ### Step 1 — Install Ollama
